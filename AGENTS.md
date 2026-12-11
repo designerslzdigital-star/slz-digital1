@@ -8,6 +8,7 @@
 - Send internal lead notifications through Resend only after private storage, with a lead-ID idempotency key and persisted send status; notification failures must not discard leads or block WhatsApp.
 
 ## Loading
+- Keep the dedicated software sector in a lazy-loaded component with its own navigation anchor so its media does not increase initial page loading.
 - Keep hero content outside scroll-reveal wrappers and gate its image source and preload with the same desktop media query to prevent hidden mobile downloads.
 - Split lower-page sections, the footer map and the booking chat with React.lazy; load testimonial players only after interaction to reduce initial JavaScript and third-party requests.
 - Host Latin variable fonts as asset pointers, declare only supported requested weights with swap, and keep the head preloads synchronized with CSS URLs.

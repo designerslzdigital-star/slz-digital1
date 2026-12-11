@@ -16,6 +16,7 @@ import ScrollAnimator from "@/components/ScrollAnimator";
 const Testimonials = lazy(() => import("@/components/Testimonials"));
 const FAQ = lazy(() => import("@/components/FAQ"));
 const HowItWorks = lazy(() => import("@/components/HowItWorks"));
+const SoftwareSector = lazy(() => import("@/components/SoftwareSector"));
 
 const Index = () => (
   <div className="min-h-screen bg-background">
@@ -25,6 +26,9 @@ const Index = () => (
     <ScrollAnimator><Stats /></ScrollAnimator>
     <ScrollAnimator><PainPoints /></ScrollAnimator>
     <ScrollAnimator><Services /></ScrollAnimator>
+    <Suspense fallback={null}>
+      <ScrollAnimator><SoftwareSector /></ScrollAnimator>
+    </Suspense>
     <ScrollAnimator><AboutDiego /></ScrollAnimator>
     <ScrollAnimator><ClientLogos /></ScrollAnimator>
     <ScrollAnimator><Niches /></ScrollAnimator>

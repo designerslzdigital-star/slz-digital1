@@ -8,6 +8,7 @@ const WHATSAPP_URL = "https://api.whatsapp.com/send?phone=5598982990007&text=Ol�
 const navLinks = [
   { label: "Início", href: "#inicio" },
   { label: "Serviços", href: "#servicos" },
+  { label: "Sistemas", href: "#sistemas" },
   { label: "Cases", href: "#nichos" },
   { label: "Processo", href: "#processo" },
   { label: "Sobre", href: "#sobre" },
@@ -37,12 +38,12 @@ const Navbar = () => {
         </a>
 
         {/* Desktop Nav */}
-        <div className="hidden lg:flex items-center gap-8">
+        <div className="hidden lg:flex items-center gap-3 xl:gap-6">
           {navLinks.map((link) => (
             <a
               key={link.href}
               href={link.href}
-              className="text-sm text-muted-foreground hover:text-foreground transition-colors"
+              className="text-xs xl:text-sm text-muted-foreground hover:text-foreground transition-colors"
             >
               {link.label}
             </a>
