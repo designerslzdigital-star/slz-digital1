@@ -30,6 +30,7 @@ export type Database = {
           segmento: string
           telefone: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           data_horario_escolhido: string
