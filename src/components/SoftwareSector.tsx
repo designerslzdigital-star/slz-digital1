@@ -1,4 +1,4 @@
-import { ArrowUpRight, Blocks, Bot, Code2, Workflow } from "lucide-react";
+import { ArrowUpRight, Blocks, Bot, Code2, LifeBuoy, ShieldCheck, Workflow } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import softwareImage from "@/assets/software-dashboard.webp.asset.json";
 
@@ -7,9 +7,13 @@ const solutions = [
   { icon: Bot, title: "CRM e automação com IA", description: "Conecte atendimento, leads e vendas em um só fluxo." },
   { icon: Blocks, title: "Plataformas SaaS", description: "Transforme sua ideia em um produto digital por assinatura." },
   { icon: Workflow, title: "Integrações e dados", description: "Conecte ferramentas e acompanhe os indicadores do negócio." },
+  { icon: ShieldCheck, title: "Pentest e cibersegurança", description: "Testamos a segurança dos seus sistemas e mostramos as brechas antes que virem prejuízo." },
+  { icon: LifeBuoy, title: "Resgate de projetos com IA", description: "Começou um projeto com IA e ele travou? Assumimos de onde parou e colocamos para funcionar." },
 ];
 
-const whatsappUrl = `https://wa.me/5598982990007?text=${encodeURIComponent("Olá, vim pelo site da SLZ Digital e quero avaliar o desenvolvimento de um software ou sistema para minha empresa.")}`;
+const badges = ["Sob medida", "Automação e IA", "Cibersegurança", "Resgate de IA"];
+
+const whatsappUrl = `https://wa.me/5598982990007?text=${encodeURIComponent("Olá, vim pelo site da SLZ Digital e quero avaliar o desenvolvimento de um software ou sistema, um teste de segurança ou o resgate de um projeto com IA que travou.")}`;
 
 const SoftwareSector = () => (
   <section id="sistemas" aria-labelledby="software-title" className="scroll-mt-28 py-20">
@@ -27,8 +31,8 @@ const SoftwareSector = () => (
               className="aspect-[4/3] w-full object-cover"
             />
           </div>
-          <div className="relative mx-4 -mt-6 grid grid-cols-3 divide-x divide-primary/20 rounded-lg border border-primary/25 bg-card px-2 py-4 sm:mx-6">
-            {["Sob medida", "Automação e IA", "Gestão integrada"].map((label) => (
+          <div className="relative mx-4 -mt-6 grid grid-cols-2 divide-x divide-primary/20 rounded-lg border border-primary/25 bg-card px-2 py-4 sm:mx-6 sm:grid-cols-4">
+            {badges.map((label) => (
               <p key={label} className="px-2 text-center font-heading text-xs font-semibold text-foreground sm:text-sm">{label}</p>
             ))}
           </div>
@@ -40,7 +44,7 @@ const SoftwareSector = () => (
             Desenvolvimento de <span className="text-primary">Software, Sistemas e SaaS</span>
           </h2>
           <p className="leading-relaxed text-muted-foreground">
-            Desenvolvemos soluções sob medida para organizar sua operação, automatizar processos e conectar dados. Da gestão interna ao seu próximo produto digital, transformamos necessidades do negócio em tecnologia.
+            Desenvolvemos soluções sob medida para organizar sua operação, automatizar processos e conectar dados. Também testamos a segurança dos seus sistemas e assumimos projetos com IA que começaram e travaram no meio do caminho.
           </p>
 
           <div className="grid gap-x-6 gap-y-5 sm:grid-cols-2">
