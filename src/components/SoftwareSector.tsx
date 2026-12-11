@@ -1,6 +1,6 @@
 import { ArrowUpRight, Blocks, Bot, Code2, Workflow } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import softwareImage from "@/assets/software-sector.webp.asset.json";
+import softwareImage from "@/assets/software-dashboard.webp.asset.json";
 
 const solutions = [
   { icon: Code2, title: "Sistemas sob medida", description: "Gestão, portais e ferramentas desenvolvidos para a sua operação." },
@@ -19,9 +19,9 @@ const SoftwareSector = () => (
           <div className="overflow-hidden rounded-lg border border-primary/20">
             <img
               src={softwareImage.url}
-              alt="Ilustração de um sistema de gestão com painéis de vendas em notebook e tablet"
-              width={1000}
-              height={750}
+              alt="Painel de gestão de projetos com tarefas, gráficos e indicadores"
+              width={736}
+              height={736}
               loading="lazy"
               decoding="async"
               className="aspect-[4/3] w-full object-cover"
